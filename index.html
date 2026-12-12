@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ahmed Elrefaie — Oracle APEX Developer</title>
+<meta name="description" content="Oracle APEX and PL/SQL developer in Cairo. 6+ years building enterprise systems: archiving, tasks, utilities, insurance and ETA e-invoicing.">
+<meta name="theme-color" content="#060607">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23060607'/%3E%3Cg stroke='%23FF3B1F' stroke-width='1.4' fill='none'%3E%3Crect x='4' y='4' width='24' height='24'/%3E%3Cpath d='M4 12h24M4 20h24M12 4v24M20 4v24'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Inter:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#work" data-i18n="skip">Skip to content</a>
+
+<header class="hdr">
+  <a class="brand" href="#top" aria-label="Ahmed Elrefaie">
+    <span class="mark">AR</span><span class="brandname">Ahmed Elrefaie</span>
+  </a>
+  <nav class="nav">
+    <a href="#work" data-i18n="nav.work">Work</a>
+    <a href="#experience" data-i18n="nav.experience">Experience</a>
+    <a href="#process" data-i18n="nav.process">Process</a>
+    <a href="#contact" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="tools">
+    <button class="lang" id="langBtn" aria-label="Switch language">العربية</button>
+    <a class="btn small" href="#" data-cv><span data-i18n="nav.cv">CV</span> ↓</a>
+    <button class="menu" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile" id="mobileMenu">
+  <a href="#work" data-i18n="nav.work">Work<span>01</span></a>
+  <a href="#experience" data-i18n="nav.experience">Experience<span>02</span></a>
+  <a href="#process" data-i18n="nav.process">Process<span>03</span></a>
+  <a href="#contact" data-i18n="nav.contact">Contact<span>04</span></a>
+  <a href="#" data-cv><span data-i18n="contact.cv" style="font-size:20px;color:inherit;letter-spacing:0">Download CV</span><span>PDF</span></a>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="copy">
+      <div class="tag" data-i18n="hero.eyebrow">Ahmed Elrefaie — Oracle APEX Developer, Cairo</div>
+      <h1 data-i18n-html="hero.title">Systems built<br><em>row by row.</em></h1>
+      <p class="lede" data-i18n="hero.lede">I build enterprise systems on Oracle APEX and PL/SQL: secure screens, tuned queries and integrations that keep business data moving.</p>
+      <div class="stats">
+        <div class="stat"><b>6+</b><span data-i18n="stat.1">years building</span></div>
+        <div class="stat"><b>3+</b><span data-i18n="stat.2">years in APEX</span></div>
+        <div class="stat"><b>06</b><span data-i18n="stat.3">systems shipped</span></div>
+        <div class="stat"><b>02</b><span data-i18n="stat.4">Oracle certs</span></div>
+      </div>
+      <div class="actions">
+        <a class="btn" href="#work" data-i18n="hero.ctaWork">See the work</a>
+        <a class="btn ghost" href="#" data-cv><span data-i18n="hero.ctaCv">Download CV</span> <span style="color:var(--acc)">PDF ↓</span></a>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="frame" id="frame">
+        <canvas id="grid" width="840" height="1050" aria-label="Portrait of Ahmed Elrefaie rendered as a data grid"></canvas>
+        <span class="tick t1"></span><span class="tick t2"></span><span class="tick t3"></span><span class="tick t4"></span>
+        <span class="dim dimw" data-i18n="hero.dimTop">W 420 px · 12 cols</span>
+        <span class="dim dimh" data-i18n="hero.dimSide">H 525 px · 15 rows</span>
+        <span class="arrow a1" data-i18n="hero.a1">row 04 · profile</span>
+        <span class="arrow a2" data-i18n="hero.a2">row 09 · experience</span>
+        <span class="arrow a3" data-i18n="hero.a3">row 13 · projects</span>
+      </div>
+      <div class="cap" data-i18n="hero.caption">Move the cursor over the grid — the cells scatter, then reassemble</div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="track" id="track"></div>
+  </div>
+
+  <section class="sec" id="work">
+    <div class="sechead rv">
+      <div>
+        <div class="tag" data-i18n="work.label">Selected work</div>
+        <h2 data-i18n-html="work.h2">Work that <em>shipped.</em></h2>
+      </div>
+      <div class="hint" data-i18n="work.note">Drag the strip</div>
+    </div>
+    <div class="strip" id="strip">
+      <article class="card">
+        <div class="idx">01 / 06</div>
+        <div class="type" data-i18n="c1.type">Enterprise archiving</div>
+        <h3 data-i18n="c1.title">Archiving System</h3>
+        <p data-i18n="c1.desc">A document archiving platform that indexes, secures and speeds up retrieval of corporate records.</p>
+        <div class="stack"><span>Oracle APEX</span><span>PL/SQL</span><span>DB security</span></div>
+      </article>
+      <article class="card">
+        <div class="idx">02 / 06</div>
+        <div class="type" data-i18n="c2.type">Tasks &amp; alerts</div>
+        <h3 data-i18n="c2.title">TODO_TASKS</h3>
+        <p data-i18n="c2.desc">A task platform with real-time notifications, deadline tracking and reminders, with WhatsApp and email alerts.</p>
+        <div class="stack"><span>Oracle APEX</span><span>Green API</span><span>SMTP</span></div>
+      </article>
+      <article class="card">
+        <div class="idx">03 / 06</div>
+        <div class="type" data-i18n="c3.type">Utilities / workflow</div>
+        <h3 data-i18n="c3.title">DTP for Water Companies</h3>
+        <p data-i18n="c3.desc">A digital transformation system for water utilities: workflow mapping, operations data and reporting.</p>
+        <div class="stack"><span>Oracle APEX</span><span>PL/SQL</span><span>Oracle DB</span></div>
+      </article>
+      <article class="card">
+        <div class="idx">04 / 06</div>
+        <div class="type" data-i18n="c4.type">Workshop operations</div>
+        <h3 data-i18n="c4.title">Car Care System</h3>
+        <p data-i18n="c4.desc">A workshop management system for vehicle maintenance workflows, with printed job reports.</p>
+        <div class="stack"><span>Oracle APEX</span><span>Jasper Reports</span><span>PL/SQL</span></div>
+      </article>
+      <article class="card">
+        <div class="idx">05 / 06</div>
+        <div class="type" data-i18n="c5.type">Support ticketing</div>
+        <h3 data-i18n="c5.title">TTS Ticket System</h3>
+        <p data-i18n="c5.desc">A ticketing system to create, assign and track support tickets.</p>
+        <div class="stack"><span>PostgreSQL</span><span>Go</span><span>Next.js</span></div>
+      </article>
+      <article class="card">
+        <div class="idx">06 / 06</div>
+        <div class="type" data-i18n="c6.type">Tax integration</div>
+        <h3 data-i18n="c6.title">ETA E-Invoicing</h3>
+        <p data-i18n="c6.desc">Connected enterprise systems to the Egyptian Tax Authority e-invoicing platform: electronic invoice submission and tax reporting.</p>
+        <div class="stack"><span>REST APIs</span><span>PL/SQL</span><span>ETA</span></div>
+      </article>
+    </div>
+    <div class="bar"><div class="barfill" id="barfill"></div></div>
+  </section>
+
+  <section class="sec" id="experience">
+    <div class="sechead rv">
+      <div>
+        <div class="tag" data-i18n="exp.label">Experience</div>
+        <h2 data-i18n-html="exp.title">Where the systems <em>were built.</em></h2>
+      </div>
+    </div>
+    <div class="expwrap">
+      <div class="exps rv">
+        <article class="exp">
+          <div class="when"><span data-i18n="e1.d1">Jan 2025</span> — <span data-i18n="e1.d2">Present</span></div>
+          <div class="what">
+            <h3 data-i18n="e1.role">Oracle APEX Developer</h3>
+            <div class="place">HTS Group · <span data-i18n="e1.place">Cairo, Egypt</span></div>
+            <ul>
+              <li data-i18n="e1.b1">Built enterprise web applications with Oracle APEX and PL/SQL.</li>
+              <li data-i18n="e1.b2">Automated real-time notifications and transactional alerts through Green API (WhatsApp) and SMTP.</li>
+              <li data-i18n="e1.b3">Built core subsystems: Admin, ToDo Task, Evaluation, Archiving, HR and Booking.</li>
+              <li data-i18n="e1.b4">Integrated systems with the Egyptian Tax Authority e-invoicing platform.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="exp">
+          <div class="when"><span data-i18n="e2.d1">Sep 2024</span> — <span data-i18n="e2.d2">Dec 2024</span></div>
+          <div class="what">
+            <h3 data-i18n="e2.role">Oracle APEX &amp; Database Developer</h3>
+            <div class="place">Salama Takaful · <span data-i18n="e2.place">Cairo, Egypt</span></div>
+            <ul>
+              <li data-i18n="e2.b1">Developed secure Oracle APEX applications for core insurance operations and reporting dashboards.</li>
+              <li data-i18n="e2.b2">Administered enterprise Oracle databases: security, roles, object permissions and availability.</li>
+              <li data-i18n="e2.b3">Implemented an RMAN backup and recovery strategy with periodic restore testing.</li>
+              <li data-i18n="e2.b4">Integrated distributed systems using secure REST APIs and database links.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="exp">
+          <div class="when"><span data-i18n="e3.d1">May 2021</span> — <span data-i18n="e3.d2">Oct 2023</span></div>
+          <div class="what">
+            <h3 data-i18n="e3.role">Freelance Web Developer</h3>
+            <div class="place"><span data-i18n="e3.company">Self-employed</span> · <span data-i18n="e3.place">Egypt</span></div>
+            <ul>
+              <li data-i18n="e3.b1">Built and delivered web applications for clients, from the front end through back-end logic.</li>
+              <li data-i18n="e3.b2">Worked across HTML, CSS and JavaScript on the front end, and server-side logic on the back end.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="exp">
+          <div class="when"><span data-i18n="e4.d1">May 2020</span> — <span data-i18n="e4.d2">May 2021</span></div>
+          <div class="what">
+            <h3 data-i18n="e4.role">Frontend Web Developer</h3>
+            <div class="place">Future Tech · <span data-i18n="e4.place">El Mansoura, Egypt</span></div>
+            <ul>
+              <li data-i18n="e4.b1">Developed responsive, cross-browser web interfaces using HTML, CSS and JavaScript.</li>
+              <li data-i18n="e4.b2">Improved UI layout and user experience across web applications.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <aside class="side rv">
+        <h4 data-i18n="side.creds">Credentials</h4>
+        <div class="cred"><div><b data-i18n="cred.1">Oracle APEX Cloud Developer Certified Professional</b><span data-i18n="cred.1m">Oracle University · May 2025</span></div></div>
+        <div class="cred"><div><b data-i18n="cred.2">OCI 2025 AI Foundations Associate</b><span data-i18n="cred.2m">Oracle University · Sep 2025</span></div></div>
+        <div class="cred"><div><b data-i18n="cred.3">Oracle APEX Developer Advanced Diploma</b><span data-i18n="cred.3m">Space Code Academy</span></div></div>
+        <div class="cred"><div><b data-i18n="cred.4">BSc Computers &amp; Information — Computer Science</b><span data-i18n="cred.4m">Mansoura University · 2020</span></div></div>
+        <h4 style="margin-top:28px" data-i18n="side.tools">Toolbox</h4>
+        <div class="chips">
+          <span>Oracle APEX</span><span>PL/SQL</span><span>SQL</span><span>Oracle DB</span><span>REST APIs</span><span>Jasper Reports</span><span>Green API</span><span>RMAN</span><span>Git</span><span>JavaScript</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="sec" id="process">
+    <div class="sechead rv">
+      <div>
+        <div class="tag" data-i18n="process.label">How I work</div>
+        <h2 data-i18n-html="process.title">From a business rule <em>to a running screen.</em></h2>
+      </div>
+    </div>
+    <div class="steps rv">
+      <div class="step"><div class="n">01</div><h3 data-i18n="s1.t">Discovery</h3><p data-i18n="s1.d">Read the workflow before touching the schema. Who uses the system, what they do today, where the handoffs and delays are.</p></div>
+      <div class="step"><div class="n">02</div><h3 data-i18n="s2.t">Build on Oracle APEX</h3><p data-i18n="s2.d">Tables and PL/SQL packages first, then role-based screens, interactive reports and dashboards — inside APEX so the team can maintain it.</p></div>
+      <div class="step"><div class="n">03</div><h3 data-i18n="s3.t">Integrate</h3><p data-i18n="s3.d">Connect the system to what surrounds it: the ETA e-invoicing platform, REST APIs, database links, WhatsApp and email alerts.</p></div>
+      <div class="step"><div class="n">04</div><h3 data-i18n="s4.t">Deploy &amp; tune</h3><p data-i18n="s4.d">Execution plans, indexes and query tuning on the screens people actually use. RMAN backups with restore tests, then a clean handover.</p></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="tag rv" data-i18n="contact.label">Contact</div>
+    <h2 class="rv" data-i18n-html="contact.h2">Available <em>for work.</em></h2>
+    <p class="lede rv" data-i18n="contact.lede">Open to full-time Oracle APEX roles and contract builds, in Cairo or remote. Tell me what the system has to do and I'll tell you how I'd build it.</p>
+    <a class="mail rv" href="mailto:ahmed.elrefaie010@gmail.com">ahmed.elrefaie010@gmail.com</a>
+    <div class="links rv">
+      <a href="https://wa.me/201096396310" target="_blank" rel="noopener"><i>→</i><span data-i18n="contact.wa">WhatsApp</span></a>
+      <a href="https://www.linkedin.com/in/elrefaie050" target="_blank" rel="noopener"><i>→</i>LinkedIn</a>
+      <a href="https://github.com/elrefaie" target="_blank" rel="noopener"><i>→</i>GitHub</a>
+      <a href="#" data-cv><i>↓</i><span data-i18n="contact.cv">Download CV</span></a>
+    </div>
+    <div class="spec rv">
+      <div><b>SELECT</b> role, city FROM ahmed;</div>
+      <div class="out">→ <span data-i18n="spec.1">Oracle APEX Developer · Cairo, EG</span></div>
+      <div><b>SELECT</b> count(*) FROM systems;</div>
+      <div class="out">→ <span data-i18n="spec.2">6 delivered</span></div>
+      <div><b>SELECT</b> status FROM availability;</div>
+      <div class="out">→ <span data-i18n="spec.3">available for work</span></div>
+      <div><b>SELECT</b> years FROM experience;</div>
+      <div class="out">→ <span data-i18n="spec.4">6+ total · 3+ in APEX</span></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="fname">Ahmed Elrefaie · <span data-i18n="foot.city">Cairo, Egypt</span></div>
+  <a class="totop" href="#top" data-i18n="foot.top">Back to top ↑</a>
+</footer>
+
+<div class="statusbar">
+  <div class="avail"><span class="dot"></span><span data-i18n="status.available">Available for work</span></div>
+  <div class="clock" id="clock">CAIRO 00:00:00</div>
+  <a class="cvlink" href="#" data-cv><span data-i18n="sb.cv">Download CV</span> <span>↓</span></a>
+</div>
+
+<script src="cv-data.js"></script>
+<script src="i18n.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
