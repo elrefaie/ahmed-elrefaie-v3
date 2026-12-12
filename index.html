@@ -196,10 +196,12 @@
       </div>
       <aside class="side rv">
         <h4 data-i18n="side.creds">Credentials</h4>
-        <div class="cred"><div><b data-i18n="cred.1">Oracle APEX Cloud Developer Certified Professional</b><span data-i18n="cred.1m">Oracle University · May 2025</span></div></div>
-        <div class="cred"><div><b data-i18n="cred.oci">Oracle Cloud Infrastructure (OCI)</b><span data-i18n="cred.ocim">Oracle University</span></div></div>
-        <div class="cred"><div><b data-i18n="cred.2">OCI 2025 AI Foundations Associate</b><span data-i18n="cred.2m">Oracle University · Sep 2025</span></div></div>
-        <div class="cred"><div><b data-i18n="cred.3">Oracle APEX Developer Advanced Diploma</b><span data-i18n="cred.3m">Space Code Academy</span></div></div>
+        <div class="cred" data-cert="apex" role="button" tabindex="0"><div><b data-i18n="cred.1">Oracle APEX Cloud Developer Certified Professional</b><span data-i18n="cred.1m">Oracle University · May 2025</span></div><span class="chint" data-i18n="cert.hint">View</span></div>
+        <div class="cred" data-cert="ocif" role="button" tabindex="0"><div><b data-i18n="cred.oci">Oracle Cloud Infrastructure 2025 Certified Foundations Associate</b><span data-i18n="cred.ocim">Oracle University · Sep 2025</span></div><span class="chint" data-i18n="cert.hint">View</span></div>
+        <div class="cred" data-cert="ociai" role="button" tabindex="0"><div><b data-i18n="cred.2">Oracle Cloud Infrastructure 2025 AI Foundations Associate</b><span data-i18n="cred.2m">Oracle University · Sep 2025</span></div><span class="chint" data-i18n="cert.hint">View</span></div>
+        <div class="cred" data-cert="diploma" role="button" tabindex="0"><div><b data-i18n="cred.3">Oracle APEX Developer Advanced Diploma</b><span data-i18n="cred.3m">Space Code Academy · Aug 2025</span></div><span class="chint" data-i18n="cert.hint">View</span></div>
+        <div class="cred"><div><b data-i18n="cred.5">Advanced ITI Training Tracks</b><span data-i18n="cred.5m">Software Engineering · SQL Server · C# · Entity Framework · ASP.NET MVC</span></div></div>
+        <div class="cred"><div><b data-i18n="cred.6">New Horizons</b><span data-i18n="cred.6m">Java SE and Android Native Application Development</span></div></div>
         <div class="cred"><div><b data-i18n="cred.4">BSc Computers &amp; Information — Computer Science</b><span data-i18n="cred.4m">Mansoura University · 2020</span></div></div>
         <h4 style="margin-top:28px" data-i18n="side.tools">Toolbox</h4>
         <div class="chips">
@@ -259,6 +261,10 @@
   <a class="cvlink" href="#" data-cv><span data-i18n="sb.cv">Download CV</span> <span>↓</span></a>
 </div>
 
+<div class="certmodal" id="certModal" hidden>
+  <button class="certx" id="certClose" aria-label="Close certificate">×</button>
+  <img id="certImg" alt="">
+</div>
 <script src="portrait-data.js"></script>
 <script src="cv-data.js"></script>
 <script src="i18n.js"></script>
