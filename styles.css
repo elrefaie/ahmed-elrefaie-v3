@@ -27,7 +27,7 @@ html[data-theme="dark"]{
   --acc:#C74634; --acc2:#F0735A; --brand:#E07C61; --link:#6FC2E4; --ink:#312D2A;
   --line:#3B3633; --line2:rgba(255,255,255,.09); --edge:rgba(255,255,255,.2); --hair:rgba(255,255,255,.1);
   --card:#201E1C; --hdr:rgba(22,21,19,.94);
-  --portrait:radial-gradient(115% 100% at 50% 26%, #4E4843 0%, #3B3631 46%, #2A2624 100%);
+  --portrait:radial-gradient(120% 105% at 50% 24%, #6A6259 0%, #4B443E 45%, #2C2825 100%);
   --band:#312D2A; --band-fg:#F6F3EE; --band-mid:rgba(246,243,238,.8); --band-line:rgba(255,255,255,.18);
   --shadow:0 4px 8px rgba(0,0,0,.4); --shadow-h:0 10px 22px rgba(0,0,0,.55);
   --status:#0F0E0D; --status-fg:rgba(255,255,255,.72); --status-strong:#FFFFFF;
@@ -118,6 +118,8 @@ html[lang="ar"] .stat span{max-width:16ch;letter-spacing:0;text-transform:none;f
 .stage{position:relative;display:flex;flex-direction:column;align-items:center;gap:30px}
 .frame{position:relative;width:min(100%,400px);aspect-ratio:1/1;border:1px solid var(--line);background:var(--portrait)}
 .frame canvas{width:100%;height:100%;touch-action:pan-y}
+html[data-theme="dark"] .frame{box-shadow:inset 0 0 0 1px rgba(246,243,238,.07),0 10px 30px rgba(0,0,0,.45)}
+html[data-theme="dark"] .frame canvas{filter:drop-shadow(0 0 .9px rgba(246,243,238,.5))}
 .tick{position:absolute;width:9px;height:9px;border:1px solid var(--acc)}
 .t1{top:-5px;left:-5px}.t2{top:-5px;right:-5px}.t3{bottom:-5px;left:-5px}.t4{bottom:-5px;right:-5px}
 .dim{position:absolute;font-family:var(--mono);font-size:10px;color:var(--mid);letter-spacing:.08em;white-space:nowrap}
