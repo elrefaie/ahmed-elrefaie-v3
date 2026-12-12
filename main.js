@@ -258,15 +258,20 @@
     var close = document.getElementById('certClose');
     if (!modal || !img) return;
     var loading = false;
+    var files = ['cert-images.js', 'cert-images-b.js'];
+    var fi = 0;
     function ensure(cb) {
       if (window.CERT_IMAGES) return cb();
       if (loading) return;
       loading = true;
-      var s = document.createElement('script');
-      s.src = 'cert-images.js';
-      s.onload = function () { loading = false; cb(); };
-      s.onerror = function () { loading = false; };
-      document.head.appendChild(s);
+      (function next() {
+        if (fi >= files.length) { loading = false; cb(); return; }
+        var s = document.createElement('script');
+        s.src = files[fi++];
+        s.onload = next;
+        s.onerror = next;
+        document.head.appendChild(s);
+      })();
     }
     function open(key) {
       ensure(function () {
