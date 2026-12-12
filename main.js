@@ -206,6 +206,26 @@
     });
   })();
 
+  /* ---------- hero dimension labels (live from the frame) ---------- */
+  (function () {
+    var top = document.querySelector('.dimw'), side = document.querySelector('.dimh');
+    var frame = document.querySelector('.frame');
+    if (!top || !side || !frame) return;
+    function sync() {
+      var b = frame.getBoundingClientRect();
+      var w = Math.round(b.width), h = Math.round(b.height);
+      var ar = document.documentElement.lang === 'ar';
+      top.textContent = ar ? ('العرض ' + w + ' بكسل · 12 عمود') : ('W ' + w + ' px · 12 cols');
+      side.textContent = ar ? ('الارتفاع ' + h + ' بكسل · 15 صف') : ('H ' + h + ' px · 15 rows');
+    }
+    window.addEventListener('resize', sync);
+    document.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest('#langBtn')) { setTimeout(sync, 0); setTimeout(sync, 120); }
+    });
+    sync();
+    setTimeout(sync, 400);
+  })();
+
   /* ---------- CV download ---------- */
   (function () {
     function b64ToBlob(b64) {
