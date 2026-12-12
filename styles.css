@@ -194,7 +194,17 @@ html[lang="ar"] .exp .place{letter-spacing:0;text-transform:none;font-size:12px}
 .side h4{font-family:var(--sans);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mid);
   margin:0 0 18px;font-weight:600}
 html[lang="ar"] .side h4{letter-spacing:0;text-transform:none;font-size:12px}
-.cred{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--hair)}
+.cred{display:flex;gap:12px;justify-content:space-between;align-items:flex-start;padding:12px 0;border-top:1px solid var(--hair)}
+.cred[data-cert]{cursor:pointer;padding-inline:6px;margin-inline:-6px;border-radius:6px;transition:background .2s}
+.cred[data-cert]:hover{background:var(--line2)}
+.cred[data-cert]:hover .chint{color:var(--acc)}
+.cred .chint{font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);flex-shrink:0;padding-top:3px;transition:color .2s}
+html[lang="ar"] .cred .chint{letter-spacing:0;text-transform:none;font-size:10px}
+.certmodal{position:fixed;inset:0;z-index:300;background:rgba(10,9,8,.88);display:grid;place-items:center;padding:24px;backdrop-filter:blur(4px)}
+.certmodal[hidden]{display:none}
+.certmodal img{max-width:min(1000px,92vw);max-height:86vh;width:auto;border-radius:8px;background:#fff;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.certx{position:absolute;top:16px;inset-inline-end:20px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(0,0,0,.35);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0}
+.certx:hover{background:rgba(255,255,255,.16)}
 .cred:first-of-type{border-top:0;padding-top:0}
 .cred b{display:block;font-weight:500;font-size:14px;line-height:1.45;color:var(--fg)}
 .cred span{display:block;font-family:var(--sans);font-size:12px;color:var(--mid);margin-top:3px}
