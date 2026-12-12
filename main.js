@@ -226,6 +226,30 @@
     setTimeout(sync, 400);
   })();
 
+  /* ---------- light / dark theme ---------- */
+  (function () {
+    var btn = document.getElementById('themeBtn');
+    var root = document.documentElement;
+    var mq = window.matchMedia('(prefers-color-scheme: dark)');
+    function stored() { try { return localStorage.getItem('ae-theme'); } catch (e) { return null; } }
+    function apply(t) {
+      root.setAttribute('data-theme', t);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', t === 'dark' ? '#161513' : '#FFFFFF');
+      if (btn) btn.setAttribute('aria-pressed', t === 'dark' ? 'true' : 'false');
+    }
+    var s = stored();
+    apply(s === 'dark' || (s !== 'light' && mq.matches) ? 'dark' : 'light');
+    if (btn) btn.addEventListener('click', function () {
+      var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      apply(next);
+      try { localStorage.setItem('ae-theme', next); } catch (e) {}
+    });
+    var onChange = function (e) { if (!stored()) apply(e.matches ? 'dark' : 'light'); };
+    if (mq.addEventListener) mq.addEventListener('change', onChange);
+    else if (mq.addListener) mq.addListener(onChange);
+  })();
+
   /* ---------- CV download ---------- */
   (function () {
     function b64ToBlob(b64) {
