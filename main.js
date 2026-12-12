@@ -250,6 +250,52 @@
     else if (mq.addListener) mq.addListener(onChange);
   })();
 
+
+  /* ---------- certificate viewer ---------- */
+  (function () {
+    var modal = document.getElementById('certModal');
+    var img = document.getElementById('certImg');
+    var close = document.getElementById('certClose');
+    if (!modal || !img) return;
+    var loading = false;
+    function ensure(cb) {
+      if (window.CERT_IMAGES) return cb();
+      if (loading) return;
+      loading = true;
+      var s = document.createElement('script');
+      s.src = 'cert-images.js';
+      s.onload = function () { loading = false; cb(); };
+      s.onerror = function () { loading = false; };
+      document.head.appendChild(s);
+    }
+    function open(key) {
+      ensure(function () {
+        var src = (window.CERT_IMAGES || {})[key];
+        if (!src) return;
+        img.src = src;
+        modal.hidden = false;
+        document.documentElement.style.overflow = 'hidden';
+      });
+    }
+    function shut() {
+      modal.hidden = true;
+      img.removeAttribute('src');
+      document.documentElement.style.overflow = '';
+    }
+    document.addEventListener('click', function (e) {
+      var row = e.target.closest ? e.target.closest('.cred[data-cert]') : null;
+      if (row) { open(row.getAttribute('data-cert')); return; }
+      if (e.target === modal || e.target === close) shut();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !modal.hidden) shut();
+      var a = document.activeElement;
+      if ((e.key === 'Enter' || e.key === ' ') && a && a.classList && a.classList.contains('cred') && a.getAttribute('data-cert')) {
+        e.preventDefault(); open(a.getAttribute('data-cert'));
+      }
+    });
+  })();
+
   /* ---------- CV download ---------- */
   (function () {
     function b64ToBlob(b64) {
