@@ -259,6 +259,8 @@ html[lang="ar"] .statusbar{letter-spacing:0;text-transform:none;font-size:11px}
   .stats{gap:16px}
   .stat span{font-size:9px}
 }
+/* the marquee only shows when the hero + status bar leave room for it */
+@media(max-height:820px){.ticker{display:none}}
 @media(prefers-reduced-motion:reduce){
   .track{animation:none}
   .rv{opacity:1;transform:none;transition:none}
